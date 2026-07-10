@@ -1,1 +1,5 @@
 # Medical Platform
+
+MedVault is a FastAPI and React personal health record platform. See
+`docs/deployment-free-cloud.md` for the dummy-data development deployment using Vercel,
+Render, and Supabase.

@@ -22,6 +22,12 @@ class Settings(BaseSettings):
 
     upload_dir: str = "./uploads"
     max_upload_size_bytes: int = 10 * 1024 * 1024  # 10 MB
+    storage_backend: str = "local"
+    s3_endpoint_url: str = ""
+    s3_region: str = ""
+    s3_bucket: str = ""
+    s3_access_key_id: str = ""
+    s3_secret_access_key: str = ""
 
 
 settings = Settings()
